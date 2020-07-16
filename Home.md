@@ -5,7 +5,10 @@ This is the final project for SEG-2105 of University of Ottawa.
 In this project, I am developing some extra features and functions for an Andriod calculator app based on the previous works that I have done for assignment 3 of this coures. The previous works of assignment 3 is committed as functioning version in the repository. 
 
 The extra features and functions can be summarized as following points:
-    1. Adding parentheses button for inserting brackets.
+
+
+***
+1. Adding parentheses button for inserting brackets.
     2. Adding +/- button to sign the numbers or the reuslts.
     3. Adding delete button for undo operations.
     4. Allowing user to do operations (moving pointer) at TextView area.
@@ -13,3 +16,4 @@ The extra features and functions can be summarized as following points:
     6. Rearrange the layout, and changing a little bit on the appearance.
 
 More extra fesutes and functions may be added in the future.
+

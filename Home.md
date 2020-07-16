@@ -6,8 +6,6 @@ In this project, I am developing some extra features and functions for an Andrio
 
 The extra features and functions can be summarized as following points:
 
-***
-
 1. Adding parentheses button for inserting brackets.
 2. Adding +/- button to sign the numbers or the reuslts.
 3. Adding delete button for undo operations.

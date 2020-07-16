@@ -7,6 +7,6 @@ Here is the link where you can get the apk file for this calculator.
 **Download Link:** https://github.com/MikuFan239/Andriod_Calculator
 ***
 
-Here is the link for you to download Android studio which you can use to make some changes on your own for this calculator, or use the emulator inside it to run this calculator.
+Here is the link for you to download Android studio which you can use to make some changes on your own, or use the emulator inside it to run this calculator.
 
 **Download Link:** https://developer.android.com/studio 

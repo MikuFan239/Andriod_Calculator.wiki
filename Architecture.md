@@ -1,1 +1,1 @@
-# **Andriod Calculator Architecture: **
+# **Andriod Calculator Architecture:**

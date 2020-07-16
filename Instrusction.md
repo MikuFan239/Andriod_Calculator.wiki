@@ -1,5 +1,5 @@
 # Hardware Requirements:
-In order to run this app, you must have an Android smartphone or you could use any type of Android emulator (Android stuido has its own emulator) which allows you to run Andriod apps on your computer. 
+In order to run this app, you must have an **Android smartphone** or you could use any type of **Android emulator** (Android stuido has its own emulator) which allows you to run Andriod apps on your computer. 
 
 # Software Requirements:
 Here is the link where you can get the apk file for this calculator.

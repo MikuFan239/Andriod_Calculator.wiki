@@ -10,3 +10,8 @@ Here is the link where you can get the apk file for this calculator.
 Here is the link for you to download Android studio which you can use to make some changes on your own, or use the emulator inside it to run this calculator.
 
 **Download Link:** https://developer.android.com/studio 
+
+# Steps to run the app:
+1. Move the calculator.apk file to your Android smartphone or the emulator you installed on your comupter.
+2. Find the corresponding directory where stores the calculator.apk file, and cliks on it to install the app.
+3. Find the icon named Calculator on your phone main page and clik on it to run and use the calculator.

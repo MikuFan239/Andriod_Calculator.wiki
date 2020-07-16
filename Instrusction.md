@@ -3,12 +3,8 @@ In order to run this app, you must have an Android smartphone or you could use a
 
 # Software Requirements:
 Here is the link where you can get the apk file for this calculator.
-***
-
-https://github.com/MikuFan239/Andriod_Calculator
+**Download Link:** https://github.com/MikuFan239/Andriod_Calculator
 ***
 
 Here is the link for you to download Android studio which you can use to make some changes on your own for this calculator, or use the emulator inside it to run this calculator.
-***
-
-https://developer.android.com/studio 
+**Download Link:** https://developer.android.com/studio 

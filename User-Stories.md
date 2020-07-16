@@ -1,5 +1,5 @@
-**1.** The calculations obey basic mathmatical rules. The user does a multiply opperation after a addition opperation, then the multiply should be calculated 
-   firstly. For eaxmple, 2+2×2 should show 6 instead of 8.
+**1.** The calculations obey basic mathmatical rules. The user does a multiply opperation after a addition opperation, then the multiply should be 
+   calculated firstly. For eaxmple, 2+2×2 should show 6 instead of 8.
 
 **2.** If user continuously presses equal button after division, calculator will recursively do the same division to the dividend, and the new result 
    is the new dividend where divisor keep same. This feature applies to all type of calculation.

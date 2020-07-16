@@ -11,7 +11,7 @@ Here is the link for you to download Android studio which you can use to make so
 
 **Download Link:** https://developer.android.com/studio 
 
-# Steps to run the app:
+# Steps to Run the App:
 1. Move the calculator.apk file to your Android smartphone or the emulator you installed on your comupter.
 2. Find the corresponding directory where stores the calculator.apk file, and cliks on it to install the app.
 3. Find the icon named Calculator on your phone main page and clik on it to run and use the calculator.

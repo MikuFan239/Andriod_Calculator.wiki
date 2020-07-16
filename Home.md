@@ -1,6 +1,6 @@
 Welcome to the Andriod_Calculator wiki!
 
-This is the final project for SEG-2105 of University of Ottawa.
+This is the final project for SEG-2105 course of University of Ottawa.
 
 In this project, I am developing some extra features and functions for an Andriod calculator app based on the previous works that I have done for assignment 3 of this coures. The previous works of assignment 3 is committed as functioning version in the repository. 
 

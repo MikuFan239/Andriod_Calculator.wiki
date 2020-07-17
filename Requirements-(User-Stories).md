@@ -11,7 +11,7 @@ User can delet operations and operands in sequence by press delet button. The ne
 Any operator, except parentheses, can be only enter once before the next number been entered, calculator will change to other operator if any other operating button has been pressed before the next number, except percentage button that allow operator after it.
 
 # 5:
-The negative sign and percentage sign will disapper by double cliking on the corresponding buttons.
+The negative sign will disapper by double cliking on the corresponding buttons.
 
 # 6:
 User can continuously enter open bracket, and the calculator will still do the correspoing calculation even if the number of open bracket did not match the close bracket. For example, (((1+2)×3 will show 9 and (((1+2×3 will show 7.

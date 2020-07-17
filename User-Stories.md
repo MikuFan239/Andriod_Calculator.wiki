@@ -8,7 +8,7 @@ If user continuously presses equal button after division, calculator will recurs
 Any operator and number can be deleted, via touching screen to move pointer, at any place in the TextView. The new result show be calculated automatically after editing.
 
 # User story 4:
-Any operator, including parentheses, can be only enter once before the next number been entered, calculator will change to other operator if any other operating button has been pressed before the next number.
+Any operator, except parentheses, can be only enter once before the next number been entered, calculator will change to other operator if any other operating button has been pressed before the next number, except percentage button that allow operator after it.
 
 # User story 5:
 The negative sign will disapper by double cliking on +/- button.

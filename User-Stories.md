@@ -5,7 +5,7 @@ The calculations obey basic mathmatical rules. The user does a multiply opperati
 If user continuously presses equal button after division, calculator will recursively do the same division to the dividend, and the new result is the new dividend where divisor keep same. This feature applies to all type of calculation.
 
 # User story 3:
-Any operator and number can be deleted, via touching screen to move pointer, at any place in the TextView. The new result show be calculated automatically after editing.
+User can delet operation and operands in sequence by press delet button. The new result show be calculated automatically after editing.
 
 # User story 4:
 Any operator, except parentheses, can be only enter once before the next number been entered, calculator will change to other operator if any other operating button has been pressed before the next number, except percentage button that allow operator after it.

@@ -11,7 +11,7 @@ The extra features and functions can be summarized as following points:
 3. Adding delete button for undo operations.
 4. Allowing user to do operations (moving pointer) at TextView area.
 5. Revise % button to function as percentage.
-6. Rearrange the layout, and changing a little bit on the appearance.
+6. Rearrange the layout, and change the appearance, such as app icon and button color.
 
 More extra fesutes and functions may be added in the future.
 

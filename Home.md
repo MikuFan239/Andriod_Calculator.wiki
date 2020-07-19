@@ -6,12 +6,11 @@ In this project, I am developing some extra features and functions for an Andrio
 
 The extra features and functions can be summarized as following points:
 
-1. Adding parentheses button for inserting brackets.
+1. Adding % button to function as percentage.
 2. Adding +/- button to sign the numbers or the reuslts.
 3. Adding delete button for undo operations.
-4. Adding % button to function as percentage.
-5. Allowing user to do operations (moving pointer) at TextView area.
-6. Rearrange the layout, and change the appearance, such as app icon and button color.
+4. Adding parentheses button for inserting brackets.
+5. Rearrange the layout, and change the appearance, such as app icon and button color.
 
 More extra fesutes and functions may be added in the future.
 

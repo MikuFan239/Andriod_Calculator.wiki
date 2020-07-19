@@ -9,8 +9,9 @@ The extra features and functions can be summarized as following points:
 1. Adding % button to function as percentage.
 2. Adding parentheses button for inserting brackets.
 3. Adding +/- button to sign the numbers or the reuslts.
-4. Adding delete button for undo operations.
-5. Rearrange the layout, and change the appearance, such as app icon and button color.
+4. Revising equal button.
+5. Adding delete button for undo operations.
+6. Rearrange the layout, and change the appearance, such as app icon and button color.
 
 More extra fesutes and functions may be added in the future.
 

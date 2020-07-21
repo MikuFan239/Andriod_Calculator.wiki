@@ -57,3 +57,6 @@ Press once: 1×(2+3)=5 -> Press twice: 25 -> Press three times: 125
 
 ### TestsCase3:
 Press once: 1+50%=1.5 -> Press twice: 2 -> Press three times: 2.5
+
+#Link For Test Demonstration:
+https://github.com/MikuFan239/Andriod_Calculator/blob/newFunctions/Test.mp4

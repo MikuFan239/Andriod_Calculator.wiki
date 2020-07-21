@@ -23,7 +23,7 @@ Percentage before multiplication: 2+3%×5=2.15
 Nomarl calculation involve parentheses: (1+2)×3=9
 
 ### TestsCase2
-Multiple parentheses: 1(((2×(3-5)+2)=0
+Multiple parentheses: 1+(((2×(3-5)+2)=-1
 
 ### TestsCase3
 Parentheses wihtout close bracket: 2×(1-3=-4

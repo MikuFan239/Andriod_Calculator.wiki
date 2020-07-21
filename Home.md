@@ -13,5 +13,7 @@ The extra features and functions can be summarized as following points:
 5. Adding delete button for undo operations.
 6. Rearrange the layout, and change the appearance, such as app icon and button color.
 
-More extra fesutes and functions may be added in the future.
+More extra fesutes and functions may be added in the future:
+1. Adding Linear layout which allows button and text view atuo resize in different size of screen.
+1. Allow fucntions such as sin, cos, pow, and etc. 
 

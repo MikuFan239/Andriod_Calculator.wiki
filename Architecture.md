@@ -36,3 +36,4 @@ It contains to files:
 ### Tips for Improvement on Current System:
 1. The parentheses arithmetic expression does not allows percentage function, so **revise the private method bracketCal to enable percentage in parentheses operations.**
 1. Revise the bracketCal method that allows evaluate arithmetic expression without the help of Evaluate class.
+1. The delete operation does not allows percentage function.

@@ -16,4 +16,5 @@ In this project, I am developing some extra features and functions for an Andrio
 # More extra fesutes and functions may be added in the future:
 1. Adding Linear layout which allows button and text view atuo resize in different size of screen.
 1. Allow fucntions such as sin, cos, pow, and etc. 
+1. Parentheses that allow percentage function.
 

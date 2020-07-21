@@ -1,6 +1,4 @@
 # **Architecture**
-## Pattern:
-
 ## **Aspects of System**
 ### Layout
 You can find code for the layout of this application via the link below:

@@ -27,7 +27,7 @@ It contains to files:
 
 ## **Package Diagram**
 
-![](https://ibb.co/jLWt8nx)
+![](https://github.com/MikuFan239/Andriod_Calculator/blob/newFunctions/Package%20Diagram.png)
 
 ## **Future Development**
 

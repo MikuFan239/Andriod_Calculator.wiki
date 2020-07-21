@@ -1,5 +1,4 @@
-# **Architecture**
-## **Aspects of System**
+# **Aspects of System**
 ### Layout
 You can find code for the layout of this application via the link below:
 https://github.com/MikuFan239/Andriod_Calculator/tree/master/Simple_Calculator/app/src/main/res/layout
@@ -23,11 +22,11 @@ It contains to files:
 
 1. Application name: https://github.com/MikuFan239/Andriod_Calculator/blob/master/Simple_Calculator/app/src/main/res/values/strings.xml
 
-## **Package Diagram**
+# **Package Diagram**
 
 ![](https://github.com/MikuFan239/Andriod_Calculator/blob/newFunctions/Package%20Diagram.png)
 
-## **Future Development**
+# **Future Development**
 
 ### Suggest Additional Feastures
 1. Adding Linear layout which allows button and text view atuo resize in different size of screen.

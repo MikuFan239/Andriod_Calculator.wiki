@@ -27,7 +27,7 @@ It contains to files:
 
 ## **Package Diagram**
 
-![Package Diagram](https://ibb.co/DgH25qj)
+![](https://ibb.co/DgH25qj)
 
 ## **Future Development**
 
